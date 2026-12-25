@@ -1,10 +1,12 @@
 #include <stdio.h>
+#include <windows.h>
 #include <stdlib.h>
 #include <time.h>
 
 #define SIZE 15
 
 int main(void) {
+    SetConsoleOutputCP(65001);
     int arr[SIZE];
     long long even_idx_product = 1;
     int min_idx = 0;
@@ -12,7 +14,7 @@ int main(void) {
 
     srand((unsigned int)time(NULL));
 
-    // Випадкові числа в діапазоні [-50; 50]
+    // Випадкові числа в діапазоні [-   50; 50]
     for (int i = 0; i < SIZE; i++) {
         arr[i] = rand() % 101 - 50;
     }
