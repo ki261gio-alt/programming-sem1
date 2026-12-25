@@ -31,9 +31,9 @@ int main(void) {
     size_t odd = 0;
 
     if (count_even_odd(data, n, &even, &odd) == 0) {
-        printf("Кількість елементів у масиві: %zu\n", n);
-        printf("Кількість парних чисел: %zu\n", even);
-        printf("Кількість непарних чисел: %zu\n", odd);
+        printf("Кількість елементів у масиві: %llu\n", (unsigned long long)n);
+        printf("Кількість парних чисел: %llu\n", (unsigned long long)even);
+        printf("Кількість непарних чисел: %llu\n", (unsigned long long)odd);
     } else {
         printf("Помилка: некоректні вхідні параметри або нульовий покажчик!\n");
         return 1;
